@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @AchchuthaRengan
-- 👀 I’m interested in Web-Development(Mostly), .NET CORE, Web APIs,React.js, .NET(The Windows One), 
+- 👋 Hi, I’m @AchchuthaRengan, Full-Stack Web Developer with Microsoft Technology Stack
+- 👀 I’m interested in Web-Development(Mostly), .NET CORE, Web APIs,React.js, Windows Forms, SQL Server, Next.js 
 - 🌱 I’m currently learning Astro.js 
 - 💞️ I’m looking to collaborate on JavaScript Projects(Web development)
 - 📫 Reach me -> achren@30gmail.com, or ping me @https://arengan.com
